@@ -6,6 +6,7 @@ FILES
   instructions.html   Instructions Assignment + 2-3 sentence intro
   job-materials.html  Cover Letter, Resume, Mini Interview
   proposal.html       Proposal Assignment + 2-3 sentence intro
+  relection.html      Activity 10
   style.css           Colors and fonts (change the values at the top)
 
 EDIT
